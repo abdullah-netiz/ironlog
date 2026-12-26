@@ -1,0 +1,4 @@
+{
+  "FIREBASE_API_KEY": "your web API key",
+  "FIREBASE_DATABASE_URL": "https://your-project-default-rtdb.region.firebasedatabase.app"
+}
