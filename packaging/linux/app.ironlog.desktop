@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=IRONLOG
+GenericName=Fitness Tracker
+Comment=Personal Weight Gain & Fitness Tracker
+Exec=ironlog
+Icon=app.ironlog
+Terminal=false
+Categories=Utility;Sports;
+Keywords=weight;workout;nutrition;fitness;gym;journal;
+StartupNotify=true
+StartupWMClass=app.ironlog
