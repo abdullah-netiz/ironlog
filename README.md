@@ -28,7 +28,7 @@ A private fitness tracker for Android and Linux. Works offline, no ads.
 You set a start weight, a target and a number of days. IRONLOG draws the line
 between them and tells you whether your 7-day average is keeping up.
 
-| | |
+| Part | What you get |
 |---|---|
 | **Daily checklist** | Ticks itself as you log food, water, weight and workouts |
 | **Weight** | 7-day average against your plan, so one bad reading does not mislead you |
